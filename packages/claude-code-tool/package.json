@@ -1,0 +1,28 @@
+{
+  "name": "@albertorsesc/openclaw-claude-code-tool",
+  "version": "0.1.0",
+  "private": false,
+  "description": "OpenClaw plugin that delegates complex coding tasks to the Claude Code CLI.",
+  "type": "module",
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "@sinclair/typebox": "0.34.48"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.0"
+  },
+  "files": [
+    "index.ts",
+    "src/",
+    "openclaw.plugin.json"
+  ],
+  "license": "MIT"
+}

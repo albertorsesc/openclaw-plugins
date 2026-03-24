@@ -1,0 +1,50 @@
+{
+  "id": "claude-code-tool",
+  "name": "Claude Code Tool",
+  "description": "Delegate complex coding tasks to the Claude Code CLI.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "command": {
+        "type": "string",
+        "default": "claude",
+        "description": "Path or name of the Claude Code CLI binary."
+      },
+      "model": {
+        "type": "string",
+        "description": "Default model override for Claude Code (e.g., sonnet)."
+      },
+      "maxTurns": {
+        "type": "number",
+        "default": 3,
+        "description": "Default max agentic turns."
+      },
+      "timeoutMs": {
+        "type": "number",
+        "default": 120000,
+        "description": "Default timeout in milliseconds."
+      },
+      "maxOutputBytes": {
+        "type": "number",
+        "default": 524288,
+        "description": "Maximum stdout capture in bytes."
+      },
+      "dangerouslySkipPermissions": {
+        "type": "boolean",
+        "default": false,
+        "description": "Pass --dangerously-skip-permissions to Claude Code. Only enable if you understand the risks."
+      },
+      "progress": {
+        "type": "boolean",
+        "default": true,
+        "description": "Enable progress messages during execution."
+      },
+      "progressIntervalMs": {
+        "type": "number",
+        "default": 60000,
+        "description": "Minimum interval between progress messages in milliseconds."
+      }
+    }
+  }
+}
