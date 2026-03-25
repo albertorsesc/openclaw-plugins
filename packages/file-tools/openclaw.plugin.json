@@ -1,0 +1,25 @@
+{
+  "id": "file-tools",
+  "name": "File Tools",
+  "description": "Direct file operation tools (read, write, edit, glob, grep) for the agent.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "rootDir": {
+        "type": "string",
+        "description": "Root directory for file operations. All paths are sandboxed within this directory. Defaults to gateway working directory."
+      },
+      "maxOutputBytes": {
+        "type": "number",
+        "default": 524288,
+        "description": "Maximum output size in bytes (default 512KB). Larger outputs are truncated."
+      },
+      "maxEditBytes": {
+        "type": "number",
+        "default": 2097152,
+        "description": "Maximum file size in bytes for file_edit operations (default 2MB)."
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@albertorsesc/openclaw-file-tools",
+  "version": "0.1.0",
+  "private": false,
+  "description": "OpenClaw plugin providing direct file operation tools (read, write, edit, glob, grep) for agents.",
+  "type": "module",
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "@sinclair/typebox": "0.34.48",
+    "ignore": "^7.0.5",
+    "tinyglobby": "^0.2.15"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.0"
+  },
+  "files": [
+    "index.ts",
+    "src/",
+    "openclaw.plugin.json"
+  ],
+  "license": "MIT"
+}

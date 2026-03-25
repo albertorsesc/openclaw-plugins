@@ -7,6 +7,7 @@ Custom [OpenClaw](https://github.com/openclaw/openclaw) plugins, independently i
 | Package | Description | npm |
 |---------|-------------|-----|
 | [`@albertorsesc/openclaw-claude-code-tool`](./packages/claude-code-tool) | Delegate coding tasks to the Claude Code CLI | [![npm](https://img.shields.io/npm/v/@albertorsesc/openclaw-claude-code-tool)](https://www.npmjs.com/package/@albertorsesc/openclaw-claude-code-tool) |
+| [`@albertorsesc/openclaw-file-tools`](./packages/file-tools) | Direct file operations (read, write, edit, glob, grep) | [![npm](https://img.shields.io/npm/v/@albertorsesc/openclaw-file-tools)](https://www.npmjs.com/package/@albertorsesc/openclaw-file-tools) |
 
 ## Development
 

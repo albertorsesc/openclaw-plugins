@@ -33,6 +33,21 @@ importers:
         specifier: '>=2026.3.0'
         version: 2026.3.23(@napi-rs/canvas@0.1.97)
 
+  packages/file-tools:
+    dependencies:
+      '@sinclair/typebox':
+        specifier: 0.34.48
+        version: 0.34.48
+      ignore:
+        specifier: ^7.0.5
+        version: 7.0.5
+      openclaw:
+        specifier: '>=2026.3.0'
+        version: 2026.3.23(@napi-rs/canvas@0.1.97)
+      tinyglobby:
+        specifier: ^0.2.15
+        version: 0.2.15
+
 packages:
 
   '@agentclientprotocol/sdk@0.16.1':
